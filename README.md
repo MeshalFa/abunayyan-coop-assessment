@@ -1,16 +1,11 @@
-# Cybersecurity — Brute-Force Detection
+# Abunayyan Co-op Assessment
 
-Reads synthetic login logs, counts failed attempts per IP, and flags any IP with 5 or more failures.
+Completed tasks for the Abunayyan Co-op technical assessment.
 
-## Requirements
-- Python 3.x (No external packages needed; uses only the built-in `csv` module).
+## Tasks
+- **Cybersecurity** — [`cybersecurity/`](./cybersecurity)  
+  Brute-force login detection script using Python (`csv`) to flag IPs with 5 or more failed attempts.
+- **Data & Analytics (Task 03)** — [`data_analytics/`](./data_analytics)  
+  Python (`pandas`) script that generates a 100-row CSV dataset, removes duplicates, fills missing values, and reports change counts.
 
-## Files
-- **Script:** `cybersecurity/detect_bruteforce.py`
-- **Input:** `cybersecurity/login_attempts.csv`
-- **Output:** `cybersecurity/security_alerts.csv`
-
-## How to run
-```bash
-cd cybersecurity
-python detect_bruteforce.py
+Each folder contains its own script, CSV files, and `README.md` with details and run instructions.
