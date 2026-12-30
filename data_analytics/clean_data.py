@@ -23,7 +23,7 @@ table = pd.DataFrame({
 })
 
 first_10 = table.head(10)
-raw_data = pd.concat([table, first_10], ignore_index=True)
+raw_data = pd.concat([table, first_10])
 raw_data.to_csv("raw_data.csv", index=False)
 
 data = pd.read_csv("raw_data.csv")
